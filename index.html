@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142b4b"><title>Ballot Live</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./"><span class="brand-mark">✓</span> Ballot<span>Live</span></a><span id="mode-label" class="pill">Connecting…</span></header>
+<main id="app" aria-live="polite"><div class="panel loading">Connecting to voting service…</div></main>
+<footer>Ballot Live · School elections</footer>
+<template id="setup"><section class="setup-layout">
+<div class="intro"><p class="eyebrow">HOST PANEL</p><h1>Create an election.</h1><p>Set your question and candidates. Share a QR code and collect votes in real time.</p><div class="steps"><span>01 &nbsp; Create</span><span>02 &nbsp; Share</span><span>03 &nbsp; Count</span></div></div>
+<form class="panel form" id="create"><h2>Election details</h2><label for="title">Election title</label><input id="title" maxlength="120" required placeholder="e.g. Student Council Election"><label>Candidates or options</label><div id="options"></div><button type="button" class="secondary full" id="add">+ Add option</button><label class="check"><input type="checkbox" id="show" checked> Show live results</label><button type="submit" class="primary full">Start election <span>→</span></button><p class="message" id="form-error" role="alert"></p></form>
+</section></template>
+</body></html>
